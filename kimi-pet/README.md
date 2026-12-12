@@ -7,10 +7,12 @@
   <a href="#19-个动作">动作图鉴</a>　·　
   <a href="#文件与兼容性">文件与兼容性</a>　·　
   <a href="#常见问题">常见问题</a>　·　
-  <a href="../">扩展首页</a>
+  <a href="../README.md#扩展目录">返回扩展目录</a>
 </p>
 
 **Kimi助手** 是一款适用于 [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) 的非官方状态宠物。它在对话页的输入框旁显示任务进度，也会回应轻触、连点和拖动。所有动画使用透明 PNG 图集，在深浅背景上都能保留球体边缘的柔光。
+
+[![Kimi助手动态预览，依次为顶泡泡、工作、多任务、出错和待处理](assets/featured.gif)](#19-个动作)
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/ayu-1122/dsh-go/main/kimi-pet/Kimi%E5%8A%A9%E6%89%8B.zip"><img src="assets/download.png" width="220" alt="下载 Kimi助手.zip"></a>
@@ -34,6 +36,8 @@
 [![19 组动画对照图，从左到右展示蓝球的待机、触摸、任务进度与提醒动作](assets/actions.webp)](https://raw.githubusercontent.com/ayu-1122/dsh-go/main/kimi-pet/assets/actions.webp)
 
 ### 任务反馈
+
+**绿色消息框** 表示还有操作等你确认，或有问题等你回答。**绿勾** 表示这一轮已经完成，可以查看结果。看到蓝球捂住脸时，请回到对应对话查看错误提示。
 
 | 动作 | 触发场景 | 画面提示 |
 | --- | --- | --- |
@@ -102,13 +106,6 @@ GitHub 的 <strong>Code → Download ZIP</strong> 会打包整个仓库。请单
 <summary><strong>为什么没看到顶泡泡？</strong></summary>
 
 顶泡泡和张望都是随机待机动作。让蓝球空闲一会儿，或在上方图鉴中直接查看。
-
-</details>
-
-<details>
-<summary><strong>绿色消息框和绿勾有什么区别？</strong></summary>
-
-绿色消息框表示还有请求等你处理。绿勾表示这一轮已经完成，可以查看结果。
 
 </details>
 
